@@ -173,8 +173,6 @@ This project was developed collaboratively by a team of four Mining Engineering 
 - YAML configuration setup.
 - Contribution to the development and documentation of the PPE detection project.
 
-This repository is maintained as an individual technical portfolio showcase of the collaborative academic project.
-
 **Collaborators:** Akshay Kumar Reddy | Daksha Raj | Vaishnav Shinde
 ## 📚 Acknowledgements
 
